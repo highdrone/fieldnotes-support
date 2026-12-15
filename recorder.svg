@@ -33,7 +33,6 @@
 <rect x="209" y="85" width="606" height="824" rx="38" fill="url(#edge)" stroke="#0d1317" stroke-width="5"/>
 <rect x="216" y="92" width="592" height="807" rx="32" fill="url(#case)"/>
 <path d="M216 666V128q0-36 36-36h522" stroke="#fff" stroke-opacity=".82" stroke-width="4" fill="none"/>
-<path d="M249 130h31m-15 1v34m28 0v-35h15a10 10 0 0 1 0 20h-15m37-2h14m11-18h29l-19 35" stroke="#31383b" stroke-width="6" fill="none" stroke-linejoin="round"/>
 <circle cx="449" cy="144" r="6" fill="#161c20"/><circle cx="501" cy="144" r="5" fill="#989b9c"/>
 <rect x="639" y="109" width="145" height="75" rx="16" fill="#12181c" stroke="#8d9396" stroke-width="4"/>
 <path d="M658 142v9m17-17v25m18-33v41m37-34v27m18-31v35m17-22v9" fill="none" stroke="#f4f3e9" stroke-width="10" stroke-linecap="round"/>
